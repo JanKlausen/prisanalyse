@@ -146,7 +146,7 @@
     <div class="ledger" id="l_eneas"></div>
   </section>
 
-  <section class="col result" aria-live="polite">
+  <section class="col result">
     <h2>Resultat</h2>
     <div id="res"></div>
   </section>
@@ -240,7 +240,7 @@
       res.innerHTML = `
         <div class="hero-label" id="r_label"></div>
         <div class="hero" id="r_hero">0 kr</div>
-        <div class="sub" id="r_sub"></div>
+        <div class="sub" id="r_sub" aria-live="polite" aria-atomic="true"></div>
         <div class="stats">
           <div class="stat"><b id="r_mnd"></b><span>per måned</span></div>
           <div class="stat"><b id="r_pct"></b><span>lavere årskostnad</span></div>
